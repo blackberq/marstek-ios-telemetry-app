@@ -1,0 +1,14 @@
+// Personal signing values — the ONLY place you need to edit.
+//
+// DEVELOPMENT_TEAM: your Personal Team ID (Xcode › Settings › Accounts › your Apple ID › Team ID,
+//                   or pick the team once in Signing & Capabilities and copy the value).
+// BUNDLE_ID_PREFIX: must be globally unique for a free Apple ID, e.g. com.yourname.marstek
+//
+// Tip: instead of editing this file you can create Config.local.xcconfig (git-ignored)
+// with the same keys; it overrides the values below.
+
+DEVELOPMENT_TEAM =
+BUNDLE_ID_PREFIX = com.example.marstek
+APP_GROUP_ID = group.$(BUNDLE_ID_PREFIX).venus
+
+#include? "Config.local.xcconfig"

@@ -1,0 +1,358 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Battery not responding": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея не отвечает"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея не відповідає"
+          }
+        }
+      }
+    },
+    "Cancelled": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отменено"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скасовано"
+          }
+        }
+      }
+    },
+    "Charging": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заряжается"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заряджається"
+          }
+        }
+      }
+    },
+    "Device error %lld": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ошибка устройства %lld"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка пристрою %lld"
+          }
+        }
+      }
+    },
+    "Discharging": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разряжается"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розряджається"
+          }
+        }
+      }
+    },
+    "Enter your battery's IP address in Settings.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите IP-адрес батареи в Настройках."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введіть IP-адресу батареї в Налаштуваннях."
+          }
+        }
+      }
+    },
+    "Idle": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ожидание"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очікування"
+          }
+        }
+      }
+    },
+    "Invalid IP address": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неверный IP-адрес"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Невірна IP-адреса"
+          }
+        }
+      }
+    },
+    "Local Network access off": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет доступа к локальной сети"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає доступу до локальної мережі"
+          }
+        }
+      }
+    },
+    "Not on home Wi‑Fi": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не в домашней Wi‑Fi"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не в домашній Wi‑Fi"
+          }
+        }
+      }
+    },
+    "Open API port closed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Порт Open API закрыт"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Порт Open API закрито"
+          }
+        }
+      }
+    },
+    "Open app to set up": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откройте приложение для настройки"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте застосунок для налаштування"
+          }
+        }
+      }
+    },
+    "The address isn't valid (%@). Use the battery's IPv4 address, e.g. 192.168.1.50, and port 30000.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Адрес некорректен (%@). Укажите IPv4-адрес батареи, например 192.168.1.50, и порт 30000."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Адреса некоректна (%@). Вкажіть IPv4-адресу батареї, наприклад 192.168.1.50, і порт 30000."
+          }
+        }
+      }
+    },
+    "The battery didn't answer. Check the IP address and port, make sure Open API is enabled in the Marstek app and that this iPhone is on the same Wi‑Fi. If another local API client (Home Assistant, Homey) is running, pause it and try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея не ответила. Проверьте IP-адрес и порт, убедитесь, что Open API включён в приложении Marstek, а iPhone подключён к той же Wi‑Fi. Если работает другой локальный API-клиент (Home Assistant, Homey), приостановите его и попробуйте снова."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея не відповіла. Перевірте IP-адресу та порт, переконайтеся, що Open API увімкнено в застосунку Marstek, а iPhone підключено до тієї ж Wi‑Fi. Якщо працює інший локальний API-клієнт (Home Assistant, Homey), призупиніть його та спробуйте знову."
+          }
+        }
+      }
+    },
+    "The battery rejected the request. The UDP port is probably wrong or Open API is disabled in the Marstek app.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея отклонила запрос. Вероятно, указан неверный UDP-порт или Open API выключен в приложении Marstek."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея відхилила запит. Імовірно, вказано неправильний UDP-порт або Open API вимкнено в застосунку Marstek."
+          }
+        }
+      }
+    },
+    "The battery reported an error: %@ (code %lld).": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея сообщила об ошибке: %1$@ (код %2$lld)."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея повідомила про помилку: %1$@ (код %2$lld)."
+          }
+        }
+      }
+    },
+    "The battery sent an unexpected response: %@. See Diagnostics for the raw data.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея прислала неожиданный ответ: %@. Исходные данные — в Диагностике."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея надіслала неочікувану відповідь: %@. Вихідні дані — у Діагностиці."
+          }
+        }
+      }
+    },
+    "The request was cancelled.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запрос отменён."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запит скасовано."
+          }
+        }
+      }
+    },
+    "Unexpected response": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неожиданный ответ"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неочікувана відповідь"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неизвестно"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Невідомо"
+          }
+        }
+      }
+    },
+    "Your home network isn't reachable (%@). The battery can only be read over your home Wi‑Fi or a VPN to it.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Домашняя сеть недоступна (%@). Батарею можно читать только через домашнюю Wi‑Fi или VPN к ней."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Домашня мережа недоступна (%@). Батарею можна читати лише через домашню Wi‑Fi або VPN до неї."
+          }
+        }
+      }
+    },
+    "iOS is blocking access to your home network. If a permission prompt just appeared, tap Allow and retry. Otherwise enable it in Settings › Privacy & Security › Local Network.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS блокирует доступ к домашней сети. Если только что появился запрос — нажмите «Разрешить» и повторите. Иначе включите доступ в Настройки › Конфиденциальность и безопасность › Локальная сеть."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS блокує доступ до домашньої мережі. Якщо щойно з'явився запит — торкніться «Дозволити» і повторіть. Інакше увімкніть доступ у Параметри › Приватність і безпека › Локальна мережа."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
